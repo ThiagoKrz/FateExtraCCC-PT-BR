@@ -18,7 +18,7 @@ Padrão herdado e consolidado entre os projetos ativos:
 - Fate Café React (`C:/Users/Thiago/Desktop/fate-cafe-react/standards/type-moon/`)
 - FSN Remastered PT-BR (`PROMPT_REVISAO_FSN_REMASTERED_SCRIPTS.md`)
 - FHA Remastered PT-BR (`PROMPT_AGENTE_FHA_UNIFICADO.md`)
-- Mahoyo VN & Mangá (`glossario.json`, `PADRAO_NOMES.md`, `REGRAS_TRADUCAO_MANGA.md`)
+- Mahoyo VN & Mangá (`glossario.json`, `PADRAO_NOMES.md` (arquivo não disponível; regras equivalentes no vault D:\Fate Café), `REGRAS_TRADUCAO_MANGA.md` (arquivo não disponível; regras equivalentes no vault D:\Fate Café))
 - Tsukihime Remake PT-BR (`GLOSSARIO_TYPEMOON_OPERACIONAL.json`, `HANDOFF.md`)
 
 Se houver conflito entre este prompt e o glossário, **o glossário vence**.
