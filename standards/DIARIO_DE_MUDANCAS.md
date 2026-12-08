@@ -112,6 +112,26 @@ ccc-patched.iso
 
 ## Histórico
 
+### 2026-12-08 — Meltryllis no texto PT e ISO nova publicada
+
+- Decisão D-15 do vault Fate Café: **Meltryllis** em todo o Fate Café, incluindo o CCC.
+  A troca foi feita só no lado PT: 897 `msgstr` em `ptbr/` e 892 campos `pt` em
+  `trabalho/`. O EN de origem, as texturas do jogo e os títulos internos do catálogo
+  (`catalogo_ccc.py`, que dão nome aos arquivos de `trabalho/`) continuam com Meltlilith.
+  Trocar as texturas fica para depois.
+- `GLOSSARIO_CCC_OPERACIONAL.json`, `PROMPT_TRADUCAO_CCC.md` e o dicionário do
+  `glossario.py` passaram a usar Meltryllis.
+- `medida.py` conferiu 64.446 entradas sem estouro. O build completo terminou sem avisos.
+- Comparada com `ccc-ptbr-compativel.iso`, a ISO nova muda o `EBOOT.BIN` (5 bytes do nome
+  num texto nativo) e 181 arquivos do CPK. Em 178 deles a única diferença é o nome.
+  `PRELOAD.pak` (fonte), `title.pak` e `savemenu.pak` também trazem as texturas e a fonte
+  commitadas em 2026-11-20, que a ISO publicada antes (reempacotada da de 18/11) não tinha.
+- Publicada como [ccc-ptbr-2026-12-08.iso](https://drive.google.com/file/d/1AoqPY1vhVug8F3fyMR9GDxlC08qsYs50/view)
+  na pasta pública do jogo no Drive. O download sem login tem 1.443.321.856 bytes e
+  SHA-256 `8e8e697a560a42f6cbc5f44fdf513429c2888866fa4a09681b7ec623b9b22c28`,
+  igual ao da cópia gerada. O site recebeu o link novo na `main`, commit `56baf2f7`.
+- Não testada no PPSSPP antes de publicar.
+
 ### 2026-11-18 — Créditos do Fate Café (logo nos créditos finais, aviso no boot e mensagem de instalação)
 
 - Adicionada a logo oficial do Fate Café em `ptbr/graficos/fate_cafe_logo.png` (1000×1000 RGBA) e integrada à cadeia de build em três pontos:
