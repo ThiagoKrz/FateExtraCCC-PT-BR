@@ -510,7 +510,7 @@
       "Gilgamesh": "#[mestiço][mestiça]# (mongrel) ou 'verme' (worm/cur), em tom régio e arcaico; quando usa o gênero no EN: #[homem][mulher]# / #[rapaz][moça]#.",
       "BB": "Senpai (sempre preservado; sem forçar 'veterano').",
       "Elizabeth Báthory": "#[porquinho][esquilinho]# (piggy/squirrely), #[Porquinho][Esquilinho]# (Piggy/Squirrely), #[porco][esquilo]# (pig/squirrel), #[Mestre porquinho][Mestra esquilinho]# (piggy Master/squirrel Master). 'puppy' para Lancer/Archer/Karna = cachorrinho.",
-      "Jinako / Passionlip / Meltlilith": "#NICK (código de apelido do protagonista); Meltlilith pode usar também #[Sr.][Srta.]# ou provocações mantendo gênero.",
+      "Jinako / Passionlip / Meltryllis": "#NICK (código de apelido do protagonista); Meltryllis pode usar também #[Sr.][Srta.]# ou provocações mantendo gênero.",
       "Sakura / Rani / Leo / Kotomine": "#[Sr.][Srta.]# #FAMILY (Kishinami) ou #FAMILY-#NICK / #GIVEN conforme o EN.",
       "Matou Shinji / Tohsaka Rin": "#GIVEN / #NICK (informal).",
       "Monji Gatou / Dan Blackmore / Andersen": "#[rapaz][moça]# / #[garoto][garota]# / #[irmão][irmã]# conforme o contexto do EN."
@@ -589,7 +589,7 @@
     },
 
     "personagens": {
-      "nota": "Nomes próprios nunca são traduzidos. Todos os nomes japoneses completos usam ordem japonesa (Sobrenome Nome), sem mácrons (Touko, Ryuudou). Nota CCC vs FGO: no patch EN e texturas do CCC usa-se 'Meltlilith' (no FGO/Fate Café usa-se 'Meltryllis'); manter 'Meltlilith' no CCC para consistência visual com o jogo.",
+      "nota": "Nomes próprios nunca são traduzidos. Todos os nomes japoneses completos usam ordem japonesa (Sobrenome Nome), sem mácrons (Touko, Ryuudou). Nota CCC vs FGO: desde 08/12/2026 o texto PT usa 'Meltryllis', como o FGO e o resto do Fate Café (decisão D-15 do vault). As texturas do jogo ainda mostram 'Meltlilith' (do patch EN) e serão trocadas depois.",
       "termos": [
         "Kishinami Hakuno", "Tohsaka Rin", "Matou Sakura", "Matou Shinji",
         "Ryuudou Issei", "Fujimura Taiga", "Aozaki Touko", "Kotomine Kirei",
@@ -597,7 +597,7 @@
         "Nero Claudius", "Tamamo no Mae", "Tamamo-no-Mae", "Gilgamesh",
         "EMIYA", "Rani VIII", "Julius B. Harwey", "Leonardo Bistario Harwey", "Leo",
         "Twice H. Pieceman", "Gawain", "Hans Christian Andersen", "Andersen", "Karna",
-        "BB", "Passionlip", "Meltlilith", "Elizabeth Báthory", "Alice",
+        "BB", "Passionlip", "Meltryllis", "Elizabeth Báthory", "Alice",
         "Dan Blackmore", "Lil' Ronnie", "Robin Hood", "Lu Bu", "Vlad III",
         "Francis Drake", "Li Shuwen", "Arcueid Brunestud"
       ]
@@ -664,7 +664,7 @@
     "#ROFSnnnn": "Desloca o rubi horizontalmente. Vem antes do #RUBS.",
     "#FAMILY": "Sobrenome do jogador, inserido pelo jogo.",
     "#GIVEN": "Nome do jogador, inserido pelo jogo.",
-    "#NICK": "Apelido do(a) protagonista escolhido na entrada de nome (usado por Jinako, Passionlip e Meltlilith).",
+    "#NICK": "Apelido do(a) protagonista escolhido na entrada de nome (usado por Jinako, Passionlip e Meltryllis).",
     "#SVT": "Nome do Servo do jogador.",
     "#SVT[a][b][c][d]#": "Seletor de 4 variantes para o Servo escolhido: 1a = Saber (Nero), 2a = Archer (EMIYA), 3a = Caster (Tamamo), 4a = Gilgamesh.",
     "#TITM0001": "Nome do item corrente.",

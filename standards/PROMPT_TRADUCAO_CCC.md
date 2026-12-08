@@ -100,7 +100,7 @@ Nunca alterar:
 - **EMIYA (Archer):** **`#[Mestre][Mestra]#`** / `#FAMILY` / `#GIVEN`.
 - **Gilgamesh:** **`#[mestiço][mestiça]#`** (`mongrel`) / **`verme`**.
 - **BB:** **`Senpai`** (`Sakura`, `Rani`, `Leo` e `Kotomine` usam `#[Sr.][Srta.]# #FAMILY`).
-- **Jinako / Passionlip / Meltlilith:** usam **`#NICK`** (apelido do protagonista inserido pelo jogo).
+- **Jinako / Passionlip / Meltryllis:** usam **`#NICK`** (apelido do protagonista inserido pelo jogo).
 - **Seletor `#SVT[a][b][c][d]#`:** as 4 chaves correspondem exatamente a `[Saber (Nero)][Archer (EMIYA)][Caster (Tamamo)][Gilgamesh]`. Sempre traduzir as **4** variantes respeitando gênero e voz de cada um!
 - **Apelidos de Servos:** manter **`Goldy`**, **`Gorgeous`**, **`AUO`** e **`Launcher`** em inglês; traduzir **`Green Archer`** = **`Archer Verde`**, **`Green Tea`** / **`Greenchee`** = **`Chá Verde`** / **`Chazinho Verde`**, **`Red Lancer`** = **`Lancer Vermelha`**.
 
@@ -121,7 +121,7 @@ Exemplos obrigatórios no CCC:
 - `Jinako Carigiri` → **`Carigiri Jinako`**
 - `Monji Gatou` → **`Monji Gatou`**
 
-*Nota CCC vs FGO:* No patch EN e nos arquivos/texturas do CCC usa-se **`Meltlilith`** (no FGO NA / Fate Café usa-se `Meltryllis`). Mantenha **`Meltlilith`** no CCC para consistência com os gráficos, interface e dublagem exibidos no PSP.
+*Nota CCC vs FGO:* desde 08/12/2026 o texto PT usa **`Meltryllis`**, como o FGO e o resto do Fate Café (decisão D-15 do vault). O patch EN e as texturas do CCC ainda mostram `Meltlilith`; as texturas serão trocadas depois. Não use `Meltlilith` em fala, nome ou interface nova.
 
 ### Honoríficos e relações escolares
 
@@ -304,7 +304,7 @@ Escala de registro: **1** (formal/elevado) a **4** (coloquial/gíria de internet
 - **EMIYA / Sem Nome (Archer — nível 2):** Seco, maduro, sardônico, contido e pragmático; chama Hakuno de `#[Mestre][Mestra]#`; ironia cortante com cuidado oculto.
 - **Gilgamesh (nível 1):** Régio, absoluto, arrogante e arcaico; chama Hakuno de `#[mestiço][mestiça]#` / `verme`; vocabulário elevado, jamais coloquial.
 - **BB (nível 2–3):** Kouhai diabólica; alterna entre doçura artificial de apresentadora (`BB Channel`, chama Hakuno de `Senpai`) e sadismo frio e ameaçador.
-- **Meltlilith (Alter Ego do prazer — nível 1–2):** Altiva, sádica, orgulhosa, elegante como bailarina; despreza os outros, mas tem forte senso de estética e dignidade.
+- **Meltryllis (Alter Ego do prazer — nível 1–2):** Altiva, sádica, orgulhosa, elegante como bailarina; despreza os outros, mas tem forte senso de estética e dignidade.
 - **Passionlip (Alter Ego do amor e do ódio — nível 2):** Tímida, insegura, carente e defensiva, com explosões de frustração pesada.
 - **Sessyoin Kiara (nível 1):** Serena, polida, religiosa e profundamente perturbadora; fala mansa e formal escondendo devassidão absoluta.
 - **Tohsaka Rin (nível 2–3):** Afiada, confiante, pragmática, tsundere clássica; direta e impaciente.
